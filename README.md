@@ -68,12 +68,19 @@ nix run github:aaronjanse/3mux
 
 [![Packages for 3mux](https://repology.org/badge/vertical-allrepos/3mux.svg)](https://repology.org/project/3mux/versions)
 
-###### Building from source
-1. Install Golang
-2. `go get github.com/aaronjanse/3mux`
-3. Run `3mux` to launch the terminal multiplexer
+###### Using Go
 
-To update `3mux`, run `go get -u github.com/aaronjanse/3mux`
+With Go installed, run:
+
+```sh
+go install github.com/aaronjanse/3mux@latest
+```
+
+Run `3mux` to launch the terminal multiplexer. If your shell can't find it,
+add Go's binary directory to `PATH`: `GOBIN` if set, otherwise the `bin`
+subdirectory of the first `GOPATH` entry (usually `$HOME/go/bin`).
+
+To update to the latest release, run the same `go install` command again.
 
 #### Terminal.app
 _**Warning: Arrow-key-controlled pane management is currently unsupported on Terminal.app. Please use the default vim-like keybindings instead.**_  
